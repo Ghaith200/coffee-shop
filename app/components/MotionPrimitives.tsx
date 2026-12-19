@@ -36,7 +36,7 @@ export function PreloaderCurtain() {
                 textTransform: "uppercase",
               }}
             >
-              Caffino
+              Cafe House
             </motion.span>
             <div className="preloader-bar">
               <motion.div

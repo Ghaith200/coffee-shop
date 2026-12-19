@@ -1,19 +1,16 @@
-# My Chief
+# Cafe House
 
-> My Chief is a neighbourhood restaurant for freshly made food, thoughtful ingredients, and meals best enjoyed together.
+> Cafe House is a neighborhood coffee shop and roastery serving small-batch, single-origin coffee, handcrafted espresso, slow-steeped cold brew, and fresh artisan pastries.
 
 ## Website
 
 - Homepage: https://mychief.com/
-- Our story: https://mychief.com/#story
-- Specials: https://mychief.com/#specials
-- Menu: https://mychief.com/#menu
-- Reservations: https://mychief.com/#reservation
-- Our chefs: https://mychief.com/#chefs
-- Journal: https://mychief.com/#journal
+- Our story and roastery: https://mychief.com/#story
+- Seasonal specials: https://mychief.com/#specials
+- Coffee and bakery menu: https://mychief.com/#menu
 - Gallery: https://mychief.com/#gallery
+- Reservations: https://mychief.com/#reserve
 
 ## Contact
 
-- Email: hello@mychief.com
 - Phone: +1 800 234 5678

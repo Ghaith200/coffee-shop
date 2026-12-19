@@ -115,7 +115,7 @@ export const HERO_SLIDES = [
     script: "Take It Home",
     titleTop: "Warmth in",
     titleEm: "every bag.",
-    copy: "Bring Caffino home with freshly sealed 250g and 1kg roasts, ground to match your espresso machine, AeroPress, or French press.",
+    copy: "Bring Cafe House home with freshly sealed 250g and 1kg roasts, ground to match your espresso machine, AeroPress, or French press.",
     pouringName: "Roaster's Reserve Blend",
     pouringNotes: "Milk chocolate · Roasted almond · Caramel",
     pouringTemp: "Medium-Dark · Whole Bean",

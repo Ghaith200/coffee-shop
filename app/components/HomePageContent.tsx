@@ -270,7 +270,7 @@ export default function HomePageContent() {
         {/* Sticky Glassmorphic Header */}
         <header className={`site-header${isScrolled ? " is-scrolled" : ""}`}>
           <div className="container site-header__inner">
-            <a className="brand-link" href="#home" aria-label="Caffino home">
+            <a className="brand-link" href="#home" aria-label="Cafe House home">
               <Image src={logo} alt="Cafe House logo" className="brand-logo" priority />
             </a>
 
@@ -732,7 +732,7 @@ export default function HomePageContent() {
               transition={{ duration: 0.6 }}
             >
               <p className="section-heading__script">Atmosphere &amp; craft</p>
-              <h2 className="section-heading__title">Inside Caffino</h2>
+              <h2 className="section-heading__title">Inside Cafe House</h2>
               <p className="section-heading__sub">Click any photograph to inspect full-screen.</p>
             </motion.div>
 
@@ -930,7 +930,7 @@ export default function HomePageContent() {
           <div className="container">
             <div className="footer-grid">
               <div>
-                <a className="brand-link" href="#home" aria-label="Caffino home">
+                <a className="brand-link" href="#home" aria-label="Cafe House home">
                   <Image src={logo} alt="Cafe House logo" className="brand-logo" />
                 </a>
                 <p style={{ marginTop: 14, maxWidth: 280 }}>
@@ -970,13 +970,13 @@ export default function HomePageContent() {
                 </strong>
                 <div style={{ display: "grid", gap: 8 }}>
                   <a href="tel:+18002345678">+1 (800) 234-5678</a>
-                  <a href="mailto:hello@caffino.coffee">hello@caffino.coffee</a>
+                  <a href="mailto:hello@caffino.coffee">Email Cafe House</a>
                 </div>
               </div>
             </div>
 
             <div className="footer-bottom">
-              <span>© {new Date().getFullYear()} CAFFINO ROASTERY. BREWED WITH CARE.</span>
+              <span>© {new Date().getFullYear()} CAFE HOUSE. ROASTED WITH CARE.</span>
               <a href="#home">BACK TO TOP ↑</a>
             </div>
           </div>
